@@ -1,1 +1,1 @@
-30 https://raw.githubusercontent.com/vipelshaer/Shaer-Game-stick-News/refs/heads/main/SHAER_LAUNCHER_v30.apk
+51 https://raw.githubusercontent.com/vipelshaer/Shaer-Game-stick-News/refs/heads/main/SHAER_LAUNCHER_v51.apk
